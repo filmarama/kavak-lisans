@@ -1,6 +1,6 @@
 {
   "lisanslar": [
-    { "makine": "8FAC-DC88-577B-B088", "ad": "Kavak", "bitis": "2027-12-31", "aktif": true }
+    { "makine": "8FAC-DC88-577B-B088", "ad": "Kavak", "bitis": "2027-12-31", "aktif": false }
   ],
   "iptal": []
 }
